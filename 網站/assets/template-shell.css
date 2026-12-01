@@ -14,3 +14,6 @@
 @media(max-height:480px){:root{--shell-bar:44px}.app-topbar .icon-btn{height:32px}.ai-toggle{min-height:30px}.sidebar-brand{display:flex}.nav-item{min-height:32px}.sidebar-bottom{padding-block:7px}}
 
 html{height:100%;overflow:hidden}.app-body{min-height:0}.app-shell{min-height:0;overflow:hidden}.course-sidebar{height:100dvh;min-height:0;overflow:hidden}.course-tree{min-height:0}.sidebar-brand,.sidebar-bottom{flex:none}
+
+/* Match the reference landing shell while retaining course AI tools. */
+#shell[data-view="overview"] .sidebar-brand{height:52px;min-height:52px;padding-block:9px}#shell[data-view="overview"] .sidebar-brand .brand small{display:none}#shell[data-view="overview"] .sidebar-brand .brand{color:var(--accent);font-family:var(--heading)}#shell[data-view="overview"] .ai-toggle{display:none}#shell[data-view="overview"] .top-title>span{display:none}#shell[data-view="overview"] .top-title strong{font-size:15px}
