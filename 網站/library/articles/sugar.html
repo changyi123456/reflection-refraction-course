@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖度計 如何用光來估飲料濃度</title>
+<link rel="stylesheet" href="reading.css?v=20261223-licensed">
+<script defer src="../../media/公版UI/lucide.min.js"></script>
+<script defer src="../../media/公版UI/embed.js?v=20261223-1"></script>
+<script defer src="reading.js?v=20261223-licensed"></script>
+<link rel="stylesheet" href="lab.css?v=20261223-licensed">
+<script defer src="lab.js?v=20261223-licensed"></script>
+</head>
+<body class="reading">
+<main class="reader">
+  <nav class="reader-bar"><a href="index.html"><i data-lucide="library-big" aria-hidden="true"></i> 延伸文本</a>
+    <div class="turn"><a rel="prev" href="mirage.html" aria-label="熱路面的積水幻影 海市蜃樓如何形成"><i data-lucide="chevron-left" aria-hidden="true"></i><span>熱路面的積水幻影 海市蜃樓如何形成</span></a><span class="count">03 / 05</span><a rel="next" href="fiber.html" aria-label="光纖傳訊 光為何能沿彎曲路徑傳送"><span>光纖傳訊 光為何能沿彎曲路徑傳送</span><i data-lucide="chevron-right" aria-hidden="true"></i></a></div></nav><article><header class="heading"><div class="unit">光與波的折射</div><h1>糖度計 如何用光來估飲料濃度</h1></header><div class="layout"><p class="lead">果汁製作時，工作人員可以把少量液體放在糖度計的測量面上，讀取Brix數字，而不必先把每一滴水蒸乾。這種儀器並不是直接「看見糖分子」，而是先測量液體對光傳播的影響，再用已知的校正關係換算。問題因此從「這杯喝起來多甜」轉成「在指定條件下，它的折射率對應哪個讀值」。</p><figure data-lab="sugar">
+        <div class="lab-tools" hidden>
+          <div role="group" aria-label="圖解方式">
+            <button type="button" class="mode" aria-controls="scene" aria-pressed="true"><i data-lucide="camera" aria-hidden="true"></i>實拍</button>
+            <button type="button" class="mode" aria-controls="picture" aria-pressed="false"><i data-lucide="image"></i>原圖</button>
+            <button type="button" class="mode" aria-controls="model" aria-pressed="false"><i data-lucide="activity"></i>模擬</button>
+          </div>
+          <button type="button" class="reset"><i data-lucide="rotate-ccw"></i>重設</button>
+          <button type="button" class="enlarge" aria-label="放大模擬" title="放大模擬"><i data-lucide="maximize-2"></i></button>
+        </div>
+        <div id="scene">
+        <figure class="photo-unit" id="photo101"><button class="photo-focus" type="button" aria-label="放大手持式糖度計" aria-haspopup="dialog"><img width="1600" height="1200" data-shape="normal" src="photos/sugar-1.jpg" alt="手持式折射計的蓋板掀開，右下角附有透過目鏡所見的刻度。"><span><i data-lucide="zoom-in" aria-hidden="true"></i>放大</span></button><figcaption><strong>手持式糖度計</strong>右下角的小圓圖，是把柳橙汁滴在稜鏡上後，從目鏡裡看到的刻度。找一找明暗交界落在哪裡。樣品的折射率改變，這條界線也會移動。<div class="creditline"><span class="kind">實拍照片</span><a href="https://commons.wikimedia.org/wiki/File:Refractometer.jpg" target="_blank" rel="noopener noreferrer" title="Refractometer.jpg">Fernando G. (FGM) ↗</a><a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer" title="原檔，未改作">CC BY-SA 3.0</a></div></figcaption></figure>
+        </div>
+        <div id="model" hidden>
+          <div class="lab-scene">
+            <canvas role="img" width="960" height="504"></canvas>
+            <div class="readouts" aria-live="polite" aria-atomic="true"></div>
+          </div>
+          <div class="lab-controls"></div>
+          <div class="experiment"></div>
+          <small class="assume"></small>
+        </div>
+        <div id="picture" hidden><button class="expand" type="button" aria-label="放大原圖"><img width="2000" height="1100" src="../../media/source/R27.png" alt="圖中利用稜鏡與樣品界面上的臨界角求得樣品的折射率，再經溫度補償與校正，換算成 Brix 讀值。此圖非特定品牌的實際構造，未提供任何飲料實測數據。"><span><i data-lucide="zoom-in" aria-hidden="true"></i> 放大</span></button><figcaption>圖中利用稜鏡與樣品界面上的臨界角求得樣品的折射率，再經溫度補償與校正，換算成 Brix 讀值。此圖非特定品牌的實際構造，未提供任何飲料實測數據。</figcaption><p class="note">製圖方式：依物理關係繪製的教學示意，非照片。</p></div></figure><div class="prose"><p class="">折射率 n＝c/v，反映光在介質中的傳播速率。溶液的成分或濃度改變時，折射率也可能改變。有一種數位折射計利用折射率已知的稜鏡，測量稜鏡與樣品界面上的臨界角，以求得樣品的折射率。光從折射率較大的介質射向折射率較小的介質時，折射角達90°所對應的入射角稱為臨界角。感測器偵測亮暗分界，儀器再經校正與溫度補償，將量測結果換算成讀值。</p><p class="">若樣品是蔗糖水，在指定溫度等條件下，Brix可對應蔗糖的質量百分比；例如10 °Brix對應每100公克蔗糖水中有10公克蔗糖，不是每100公克水再加入10公克糖。果汁或其他飲料還有不同溶質，也會影響折射率，因此相同Brix不保證成分相同，更不能直接當成每一種飲料的精確含糖量。比較樣品時，必須留意量測溫度、儀器校正與所採用的換算尺度。</p><div class="equation"><math display="block"><mi>n</mi><mo>=</mo><mfrac><mi>c</mi><mi>v</mi></mfrac></math></div></div></div><details><summary><i data-lucide="book-marked" aria-hidden="true"></i> 原文出處</summary><p class="">Hanna Instruments Canada。Refractometry。依儀器原理、溫度補償與Brix換算說明改寫。</p><ol><li><a target="_blank" rel="noopener noreferrer" href="https://hannacan.com/parameters/refractometry-parameter/">hannacan.com <i data-lucide="external-link" aria-hidden="true"></i></a></li></ol></details></article></main><dialog aria-label="糖度計 如何用光來估飲料濃度">
+  <div class="tools"><strong>糖度計 如何用光來估飲料濃度</strong>
+    <button type="button" class="size" aria-label="放大" aria-pressed="false"><i data-lucide="zoom-in" aria-hidden="true"></i><i data-lucide="zoom-out" aria-hidden="true"></i></button>
+    <button type="button" class="close" aria-label="關閉"><i data-lucide="x" aria-hidden="true"></i></button>
+  </div>
+  <div class="viewport" tabindex="0"><img width="2000" height="1100" src="../../media/source/R27.png" alt="圖中利用稜鏡與樣品界面上的臨界角求得樣品的折射率，再經溫度補償與校正，換算成 Brix 讀值。此圖非特定品牌的實際構造，未提供任何飲料實測數據。"></div>
+</dialog>
+<dialog class="wide-lab" aria-label="放大模擬"><div class="tools"><strong>糖度計 如何用光來估飲料濃度</strong><button class="exit-lab" type="button" aria-label="關閉放大模擬"><i data-lucide="x"></i></button></div></dialog>
+</body>
+</html>

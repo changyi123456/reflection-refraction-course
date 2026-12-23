@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>波前折射互動</title><style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{max-width:1320px;margin:16px auto;padding:0 20px;color:#163932;background:#f6f9f7;font:17px/1.5 "PingFang TC","Microsoft JhengHei",sans-serif}
+h1{margin:0;font-size:26px;letter-spacing:.04em}p{margin:6px 0 12px}
+button,input,select{font:inherit;accent-color:#13695d;color:#124b43;min-width:0}
+button,select{border:1px solid #a1beb4;background:white;border-radius:7px;padding:6px 10px;cursor:pointer;min-height:38px}
+button:hover,button:focus-visible,select:focus-visible{background:#e1f3eb;border-color:#277969}
+button:active{background:#cee8df}
+canvas{display:block;width:100%;height:auto;max-width:100%;border-radius:7px}
+.box{padding:14px;border:1px solid #cbdcd5;border-radius:12px;background:white}
+.sim-heading{display:none}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(274px,25%);gap:14px;align-items:start}
+.stage,.sim-controls,.control{min-width:0}
+.sim-controls,.presets{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.sim-controls{font-size:16px}
+.sim-controls>button:first-of-type,.actions>button:first-child{background:#14695c;color:white;border-color:#14695c}
+.sim-controls>button:first-of-type:hover,.actions>button:first-child:hover{background:#0d514a}
+.control,.presets,.check,.presets button,[data-sim="A03"] .sim-controls button:last-child{grid-column:1/-1}
+.presets{padding-bottom:8px;border-bottom:1px solid #dce8e3}
+.control{display:grid;grid-template-columns:1fr auto;gap:2px 6px;align-items:center}
+.control input,.control select{grid-row:2;grid-column:1/-1;width:100%;margin:0;min-height:26px}
+.control select{padding:5px}
+.control output{font-variant-numeric:tabular-nums;color:#075d52;font-weight:700}
+.sim-readout,.read{background:#e9f4ef;padding:9px 12px;border-radius:6px;margin-top:8px;font-variant-numeric:tabular-nums;color:#0e5147;font-weight:600}
+.sim-desc,.sim-explanation{font-size:16px}
+.sim-desc{margin:12px 0 4px;color:#48655e}
+.sim-explanation p{margin:5px 0}
+.sim-explanation math{margin:8px auto}
+.pov{display:flex;gap:15px;align-items:center}
+.pov canvas{width:48%;flex-shrink:0}
+.actions{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}
+@media(max-height:800px) and (min-width:880px){
+body{margin:8px auto;padding:0 12px;font-size:16px}h1{font-size:22px}p{margin:4px 0 7px}.box{padding:10px}
+.work{gap:10px;grid-template-columns:minmax(0,1fr) 286px}.sim-controls,.presets{gap:5px}
+.sim-controls button,.actions button{font-size:15px;min-height:32px;padding:4px 7px}.control input{min-height:22px}
+.sim-desc{margin:4px 0 3px}.sim-readout{margin-top:6px;padding:6px 9px}
+}
+@media(max-width:879px){
+body{font-size:16px;margin:9px auto;padding:0 10px}h1{font-size:22px}.work{display:block}
+.sim-controls{margin-top:10px}.box{padding:8px}.presets{display:flex;flex-wrap:wrap}
+.presets button{flex:1 1 auto}.sim-controls{gap:6px}.control{grid-column:span 1}.control select{max-width:100%}
+.pov{display:block}.pov canvas{width:100%}
+}
+@media(max-width:560px){.control{grid-column:1/-1}.sim-controls button,.actions button{font-size:15px;padding:4px}.presets button{font-size:14px;min-height:32px} .sim-readout,.read{font-size:15px}}
+</style><h1>波前折射互動</h1><p>依序選擇課堂 A、B、C，比較入射角、折射角與相鄰波前的間距。兩區的波速比為第 2 區波速除以第 1 區波速。</p><div class="presets"><button onclick="model.set({angle:25,ratio:.5})">課堂A：25°、0.50</button><button onclick="model.set({angle:25,ratio:1.25})">課堂B：25°、1.25</button><button onclick="model.set({angle:0,ratio:.5})">課堂C：0°、0.50</button></div><div id="model" class="box"></div><script src="共用程式/physics.js"></script><script src="共用程式/reflection.js"></script><script src="共用程式/simulations.js"></script><script>window.model=Simulations.mount(document.getElementById("model"),"A04");model.pause();model.set({angle:25,ratio:.5});</script></html>
